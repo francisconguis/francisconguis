@@ -97,9 +97,3 @@
     <img src="https://img.shields.io/badge/GMAIL-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Gmail" />
   </a>
 </div>
-
-<br />
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=francisconguis&style=flat-square&color=38bdf8" alt="Profile Views" />
-</div>
