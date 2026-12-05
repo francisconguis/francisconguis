@@ -38,7 +38,6 @@
     <td valign="top" width="33%">
       <strong>Tools</strong><br /><br />
       <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat&logo=googlecolab&logoColor=white" alt="Google Colab" />
-      <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white" alt="Jupyter" />
       <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white" alt="VS Code" />
       <img src="https://img.shields.io/badge/Google%20Antigravity-4285F4?style=flat&logo=google&logoColor=white" alt="Google Antigravity" />
     </td>
@@ -48,13 +47,15 @@
       <strong>Frameworks</strong><br /><br />
       <img src="https://img.shields.io/badge/react%20native-%2320232a?style=flat&logo=react&logoColor=%2361DAFB" alt="React Native" />
       <img src="https://img.shields.io/badge/expo-1C1E24?style=flat&logo=expo&logoColor=white" alt="Expo" />
-      <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white" alt="Streamlit" />
       <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
     </td>
     <td valign="top" width="33%">
-      <strong>Data Science</strong><br /><br />
+      <strong>Data &amp; Visualization</strong><br /><br />
       <img src="https://img.shields.io/badge/pandas-%23150458?style=flat&logo=pandas&logoColor=white" alt="Pandas" />
       <img src="https://img.shields.io/badge/numpy-%23013243?style=flat&logo=numpy&logoColor=white" alt="NumPy" />
+      <img src="https://img.shields.io/badge/Plotly-%233F4F75?style=flat&logo=plotly&logoColor=white" alt="Plotly" />
+      <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white" alt="Streamlit" />
+      <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white" alt="Jupyter" />
     </td>
     <td valign="top" width="33%">
       <strong>Databases</strong><br /><br />
