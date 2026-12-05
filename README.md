@@ -16,43 +16,52 @@
 
 ### Tech Stack
 
-#### Languages
-<p>
-  <img src="https://img.shields.io/badge/PYTHON-0D1117?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
-  <img src="https://img.shields.io/badge/JAVA-0D1117?style=for-the-badge&logo=openjdk&logoColor=ED8B00" alt="Java" />
-  <img src="https://img.shields.io/badge/C-0D1117?style=for-the-badge&logo=c&logoColor=A8B9CC" alt="C" />
-  <img src="https://img.shields.io/badge/JAVASCRIPT-0D1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/SQL-0D1117?style=for-the-badge&logo=mysql&logoColor=4479A1" alt="SQL" />
-  <img src="https://img.shields.io/badge/HTML5-0D1117?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-0D1117?style=for-the-badge&logo=css3&logoColor=1572B6" alt="CSS3" />
-</p>
-
-#### Data Science & AI
-<p>
-  <img src="https://img.shields.io/badge/PANDAS-0D1117?style=for-the-badge&logo=pandas&logoColor=150458" alt="Pandas" />
-  <img src="https://img.shields.io/badge/NUMPY-0D1117?style=for-the-badge&logo=numpy&logoColor=013243" alt="NumPy" />
-  <img src="https://img.shields.io/badge/GOOGLE_COLAB-0D1117?style=for-the-badge&logo=googlecolab&logoColor=F9AB00" alt="Google Colab" />
-  <img src="https://img.shields.io/badge/JUPYTER-0D1117?style=for-the-badge&logo=jupyter&logoColor=F37626" alt="Jupyter" />
-  <img src="https://img.shields.io/badge/STREAMLIT-0D1117?style=for-the-badge&logo=streamlit&logoColor=FF4B4B" alt="Streamlit" />
-</p>
-
-#### Mobile, Databases & Frameworks
-<p>
-  <img src="https://img.shields.io/badge/REACT_NATIVE-0D1117?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
-  <img src="https://img.shields.io/badge/EXPO-0D1117?style=for-the-badge&logo=expo&logoColor=FFFFFF" alt="Expo" />
-  <img src="https://img.shields.io/badge/MYSQL-0D1117?style=for-the-badge&logo=mysql&logoColor=4479A1" alt="MySQL" />
-  <img src="https://img.shields.io/badge/SQLITE-0D1117?style=for-the-badge&logo=sqlite&logoColor=003B57" alt="SQLite" />
-  <img src="https://img.shields.io/badge/TAILWIND_CSS-0D1117?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" />
-</p>
-
-#### Cloud & Tools
-<p>
-  <img src="https://img.shields.io/badge/AWS-0D1117?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900" alt="AWS" />
-  <img src="https://img.shields.io/badge/NGINX-0D1117?style=for-the-badge&logo=nginx&logoColor=009639" alt="Nginx" />
-  <img src="https://img.shields.io/badge/GIT-0D1117?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
-  <img src="https://img.shields.io/badge/GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" />
-  <img src="https://img.shields.io/badge/VS_CODE-0D1117?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC" alt="VS Code" />
-</p>
+<table>
+  <tr>
+    <td valign="top" width="33%">
+      <strong>Languages</strong><br /><br />
+      <img src="https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54" alt="Python" />
+      <img src="https://img.shields.io/badge/java-%23ED8B00?style=flat&logo=openjdk&logoColor=white" alt="Java" />
+      <img src="https://img.shields.io/badge/c-%2300599C?style=flat&logo=c&logoColor=white" alt="C" />
+      <img src="https://img.shields.io/badge/javascript-%23323330?style=flat&logo=javascript&logoColor=%23F7DF1E" alt="JavaScript" />
+      <img src="https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white" alt="SQL" />
+      <img src="https://img.shields.io/badge/html5-%23E34F26?style=flat&logo=html5&logoColor=white" alt="HTML5" />
+      <img src="https://img.shields.io/badge/css3-%231572B6?style=flat&logo=css3&logoColor=white" alt="CSS3" />
+    </td>
+    <td valign="top" width="33%">
+      <strong>Cloud &amp; DevOps</strong><br /><br />
+      <img src="https://img.shields.io/badge/AWS-%23FF9900?style=flat&logo=amazonwebservices&logoColor=white" alt="AWS" />
+      <img src="https://img.shields.io/badge/nginx-%23009639?style=flat&logo=nginx&logoColor=white" alt="Nginx" />
+      <img src="https://img.shields.io/badge/git-%23F05033?style=flat&logo=git&logoColor=white" alt="Git" />
+      <img src="https://img.shields.io/badge/github-%23121011?style=flat&logo=github&logoColor=white" alt="GitHub" />
+    </td>
+    <td valign="top" width="33%">
+      <strong>Tools</strong><br /><br />
+      <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat&logo=googlecolab&logoColor=white" alt="Google Colab" />
+      <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white" alt="Jupyter" />
+      <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white" alt="VS Code" />
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="33%">
+      <strong>Frameworks</strong><br /><br />
+      <img src="https://img.shields.io/badge/react%20native-%2320232a?style=flat&logo=react&logoColor=%2361DAFB" alt="React Native" />
+      <img src="https://img.shields.io/badge/expo-1C1E24?style=flat&logo=expo&logoColor=white" alt="Expo" />
+      <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white" alt="Streamlit" />
+      <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+    </td>
+    <td valign="top" width="33%">
+      <strong>Data Science</strong><br /><br />
+      <img src="https://img.shields.io/badge/pandas-%23150458?style=flat&logo=pandas&logoColor=white" alt="Pandas" />
+      <img src="https://img.shields.io/badge/numpy-%23013243?style=flat&logo=numpy&logoColor=white" alt="NumPy" />
+    </td>
+    <td valign="top" width="33%">
+      <strong>Databases</strong><br /><br />
+      <img src="https://img.shields.io/badge/mysql-4479A1?style=flat&logo=mysql&logoColor=white" alt="MySQL" />
+      <img src="https://img.shields.io/badge/sqlite-%2307405e?style=flat&logo=sqlite&logoColor=white" alt="SQLite" />
+    </td>
+  </tr>
+</table>
 
 ---
 
