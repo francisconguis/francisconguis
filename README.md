@@ -61,7 +61,7 @@
       <img src="./portrait.svg" alt="ASCII Portrait" />
     </td>
     <td width="50%" align="center">
-      <img src="https://github-readme-stats.vercel.app/api?username=francisconguis&show_icons=true&bg_color=0d1117&border_color=30363d&title_color=38bdf8&icon_color=38bdf8&text_color=c9d1d9&ring_color=38bdf8&hide_border=true" alt="Francis Conguis GitHub Stats" />
+      <img src="https://github-stats-extended.vercel.app/api?username=francisconguis&show_icons=true&bg_color=0d1117&border_color=30363d&title_color=38bdf8&icon_color=38bdf8&text_color=c9d1d9&ring_color=38bdf8&hide_border=true" alt="Francis Conguis GitHub Stats" />
     </td>
   </tr>
 </table>
