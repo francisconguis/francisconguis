@@ -83,7 +83,7 @@
 ### Featured Projects
 
 - **[AI Pulse](https://github.com/francisconguis/ai-pulse)**: Automated async Python web scraping and AI enrichment pipeline for ArXiv, Hacker News, and GitHub Trending with a Streamlit dashboard.
-- **[SlideVault LMS](https://github.com/francisconguis/slidevault-lms-app)**: Cross-platform iOS & Android Learning Management System mobile app built with React Native and Expo.
+- **[RowSpark](https://github.com/francisconguis/RowSpark)**: Interactive Text-to-SQL data analytics copilot built with Streamlit, Gemini, SQLite, Pandas, and Plotly for querying databases and uploaded CSVs in plain English.
 - **[EventPass](https://github.com/francisconguis/eventpass-google-sheets)**: Serverless event registration, automated QR code email ticketing, and live camera check-in system using Google Apps Script and Google Sheets.
 
 ---
